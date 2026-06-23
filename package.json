@@ -1,0 +1,23 @@
+{
+  "name": "coaching-leads-backend",
+  "version": "1.0.0",
+  "description": "Express API for an online coaching lead capture app.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js",
+    "audit": "npm audit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "express-rate-limit": "^7.5.0",
+    "pg": "^8.13.1",
+    "resend": "^6.6.0"
+  }
+}
